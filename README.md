@@ -49,13 +49,13 @@ The tree models overfit: training accuracy lands between 0.93 and 0.995 against 
 Run from `course/`, in this order:
 
 ```bash
-python 01_data_preprocessing.py      # clean, save cardio_cleaned.csv, EDA plots
-python 02_pca_analysis.py            # standardise, PCA, keep 9 components, save cardio_pca.csv
-python 03_feature_selection.py       # Random Forest importance, RFE, chi-square
-python 04_supervised_learning.py     # 4 models x 2 feature sets, save model_comparison_results.csv
-python 05_unsupervised_learning.py   # K-Means and hierarchical clustering against the target
-python "Step 6 – Hyperparameter Tuning.py"    # GridSearchCV and RandomizedSearchCV, minutes not seconds
-python "Step 7 – Save the Best Model.py"      # fit the final model, save best_model.pkl and scaler.pkl
+python 01_data_preprocessing.py    # clean, save cardio_cleaned.csv
+python 02_pca_analysis.py          # PCA, 9 components
+python 03_feature_selection.py     # RF importance, RFE, chi-square
+python 04_supervised_learning.py   # 4 models x 2 feature sets
+python 05_unsupervised_learning.py # K-Means and hierarchical
+python "Step 6 – Hyperparameter Tuning.py"  # grid search, slow
+python "Step 7 – Save the Best Model.py"    # fit, save model
 ```
 
 ## Dashboard
