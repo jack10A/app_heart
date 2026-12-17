@@ -140,8 +140,64 @@ st.markdown(
             background-color: #ff5252;
         }
 
-        button[data-baseweb="tab"] {
+        button[role="tab"] {
             font-size: 0.95rem;
+        }
+
+        /* The main area sits on a dark panel, so its text has to be light.
+           Streamlit's default theme is light, which left headings and tab
+           labels dark grey on near-black. */
+        [data-testid="stMain"] * {
+            color: #e6ebf2 !important;
+        }
+
+        [data-testid="stMain"] h1,
+        [data-testid="stMain"] h2,
+        [data-testid="stMain"] h3,
+        [data-testid="stMain"] h4 {
+            color: #f8fafc !important;
+        }
+
+        /* Keep the cards, notes and the tables as they were. */
+        [data-testid="stMain"] .metric-card .label {
+            color: #9aa7b7 !important;
+        }
+
+        [data-testid="stMain"] .metric-card .value {
+            color: #f8fafc !important;
+        }
+
+        [data-testid="stMain"] .metric-card .value.ok {
+            color: #3ddc97 !important;
+        }
+
+        [data-testid="stMain"] .metric-card .value.warning {
+            color: #ff6b6b !important;
+        }
+
+        [data-testid="stMain"] .section-note {
+            color: #b8c2cf !important;
+        }
+
+        [data-testid="stMain"] [data-testid="stDataFrame"] *,
+        [data-testid="stMain"] [data-testid="stTable"] * {
+            color: #172033 !important;
+        }
+
+        button[role="tab"] {
+            color: #9fb0c3 !important;
+        }
+
+        button[data-baseweb="tab"][aria-selected="true"] {
+            color: #f8fafc !important;
+        }
+
+        [data-baseweb="tab-highlight"] {
+            background-color: #ff5252;
+        }
+
+        [data-baseweb="tab-border"] {
+            background-color: #2b3340;
         }
     </style>
     """,
